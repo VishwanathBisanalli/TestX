@@ -1,0 +1,26 @@
+[
+  {
+    "city": "Bangalore",
+    "eventName": "Tech Summit 2026",
+    "startDate": "2026-04-10",
+    "endDate": "2026-04-12"
+  },
+  {
+    "city": "Mumbai",
+    "eventName": "International Film Festival",
+    "startDate": "2026-05-01",
+    "endDate": "2026-05-05"
+  },
+  {
+    "city": "Delhi",
+    "eventName": "Auto Expo India",
+    "startDate": "2026-04-15",
+    "endDate": "2026-04-20"
+  },
+  {
+    "city": "Pune",
+    "eventName": "NH7 Weekender Concert",
+    "startDate": "2026-04-25",
+    "endDate": "2026-04-26"
+  }
+]
